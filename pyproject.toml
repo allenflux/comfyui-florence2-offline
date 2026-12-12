@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-florence2-offline"
 description = "Offline-ready, memory-guarded repackaging of ComfyUI-Florence2 with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
-version = "1.1.1"
+version = "1.1.2"
 license = { file = "LICENSE" }
 dependencies = []
 
